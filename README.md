@@ -6,7 +6,7 @@ An end-to-end Big Data project that turns **123,849 raw LinkedIn job postings** 
 
 **Main result:** salary is driven mostly by **seniority and industry**, healthcare hires the most, tech pays the most, and only **29% of job postings show a salary at all**.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ---
 
